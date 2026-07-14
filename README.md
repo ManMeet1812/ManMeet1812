@@ -1,6 +1,6 @@
 # Hi, I'm Manmeet Kaur 👋
 
-I am a research-driven Master of Engineering student at McMaster University specializing in **Systems and Automation**, with interests in **software engineering, applied AI, machine learning, robotics, automation, and intelligent systems**.
+I am Master of Engineering student at McMaster University specializing in **Systems and Automation**, with interests in **software engineering, applied AI, machine learning, robotics, automation, and intelligent systems**.
 
 I enjoy investigating complex technical problems and turning ideas into practical solutions through software development, AI, simulation, embedded systems, and data-driven experimentation. My projects include AI applications, robotics simulation, autonomous systems, cloud-based prototypes, and machine learning workflows.
 
