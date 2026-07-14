@@ -1,54 +1,276 @@
-# Hi, I'm Manmeet Kaur
+# Hi, I'm Manmeet Kaur 👋
 
-I am an M.Eng. Systems & Technology student at McMaster University, specializing in **Systems and Automation**, with interests in **robotics, reinforcement learning, machine learning, automation, and intelligent systems**.
+I am a research-driven Master of Engineering student at McMaster University specializing in **Systems and Automation**, with interests in **software engineering, applied AI, machine learning, robotics, automation, and intelligent systems**.
 
-My work focuses on building and evaluating systems that combine **AI, control, simulation, and data-driven analysis**. I enjoy working on projects that connect engineering problem-solving with predictive modeling, robotic control, and real-world system optimization.
+I enjoy investigating complex technical problems and turning ideas into practical solutions through software development, AI, simulation, embedded systems, and data-driven experimentation. My projects include AI applications, robotics simulation, autonomous systems, cloud-based prototypes, and machine learning workflows.
 
 ## Current Focus
-- Reinforcement learning for robotic locomotion
-- Robotics and autonomous systems
-- Applied machine learning for predictive analysis
-- Sustainable engineering systems
+
+- Applied AI and intelligent software systems
+- Machine learning and predictive analytics
+- Robotics simulation and reinforcement learning
+- Automation and embedded systems
+- AI-assisted engineering workflows
+- Research with practical, real-world applications
 
 ## Featured Projects
 
-### Reinforcement Learning for Humanoid Locomotion
-Built a reinforcement learning benchmarking workflow to compare PPO and off-policy methods for humanoid locomotion using **Python, PyTorch, Stable-Baselines3, Gymnasium, and MuJoCo**.
+### Humanoid Locomotion Algorithm Benchmarking
 
-### AI Incident Detection System
-Developed an end-to-end machine learning system to predict software incident risk using a **Transformer-based vulnerability model, Autoencoder-based anomaly detection, and ANN / Logistic Regression fusion**.
+Developed a Python-based workflow to compare reinforcement learning algorithms for humanoid locomotion using **Isaac Sim, MuJoCo, PyTorch, Stable-Baselines3, Holosoma, MJLab, CUDA, and Weights & Biases**.
+
+Designed repeatable simulation experiments to evaluate:
+
+- Policy behaviour and training stability
+- Reward and episode-length trends
+- Sample efficiency
+- Training speed
+- GPU-backed simulation performance
+
+### RAG-Based Document Question-Answering System
+
+Built a document question-answering application that allows users to upload PDF files and receive grounded responses with page-level references.
+
+**Technologies:** Python, Streamlit, PyMuPDF, SentenceTransformers, FAISS, OpenAI API, and Docker
+
+The workflow includes:
+
+- PDF loading and text extraction
+- Document chunking
+- Embedding generation
+- Vector retrieval
+- Prompt construction
+- Source-grounded response generation
+
+### Cloud-Based Supplier Quote Intelligence System
+
+Developed a serverless AWS application for supplier quote submission, dashboard monitoring, risk classification, and automated anomaly alerts.
+
+**Technologies:** AWS S3, API Gateway, Lambda, DynamoDB, SNS, Python, and machine learning
+
+Tested the complete workflow from quote submission and database storage to risk detection and email notification.
+
+### Smart Soil Nutrient Monitoring and Irrigation System
+
+Built an ESP32-based automation prototype that monitors soil moisture, nutrient concentration, tank level, and temperature.
+
+The system automatically:
+
+- Activates a water pump when soil is dry
+- Activates a fertilizer pump when nutrient levels are low
+- Triggers a buzzer when the water tank is low
+- Displays an alert when temperature exceeds the set limit
+
+Integrated the prototype with **ROS over Wi-Fi** for real-time sensor and actuator visualization using ROS topics, `rqt_plot`, and a custom dashboard.
 
 ### Autonomous Line-Following Robot with Self-Charging
-Designed embedded control logic for an autonomous robot that detects low battery, docks for charging, and resumes operation using **Arduino C++, finite state machine logic, motor control, and centroid-based line tracking**.
+
+Designed embedded control logic for an autonomous robot that follows a path, monitors its battery level, navigates to a charging station, recharges, and resumes operation.
+
+**Technologies and concepts:**
+
+- Arduino C++
+- Finite-state machine design
+- Motor control
+- Power monitoring
+- Centroid-based line tracking
+- Qi wireless charging
+
+### Orientation Estimation Using Sensor Fusion
+
+Developed an orientation-estimation system using accelerometer, gyroscope, and magnetometer data on an ESP32/MacIoT platform.
+
+Compared accelerometer-only estimation with sensor fusion under static and dynamic conditions while evaluating:
+
+- Drift behaviour
+- Stability
+- Computational efficiency
+- Gyroscope bias
+- Magnetometer heading
+- Filter tuning
+
+### IoT-Based Access Control System
+
+Built a Raspberry Pi-based access-control system using motion detection, RFID authentication, servo-based locking, cloud messaging, and real-time notifications.
+
+**Technologies:** Python, Raspberry Pi, PIR sensor, MFRC522 RFID, GPIO, Telegram Bot, and PubNub
+
+The system supports:
+
+- Motion-triggered authentication
+- RFID-based access decisions
+- Remote administrative commands
+- Real-time access alerts
+- Event logging
+
+### AI Incident Detection System
+
+Developed an end-to-end machine learning pipeline to predict system-safety and software-incident risk.
+
+The system combined:
+
+- Transformer-based vulnerability analysis
+- Autoencoder-based anomaly detection
+- Artificial neural networks
+- Logistic regression
+- Feature engineering and model evaluation
+
+The Transformer model achieved a **ROC-AUC of 0.781**, while the Autoencoder achieved a **ROC-AUC of 0.6733**.
 
 ### Fraud Transaction Detection System
-Built a fraud transaction prediction pipeline in **Python, Pandas, NumPy, and Scikit-learn** for risk detection and data-driven fraud analysis.
+
+Built a fraud-risk prediction pipeline using **Python, Pandas, NumPy, and Scikit-learn**.
+
+Performed:
+
+- Data cleaning
+- Exploratory data analysis
+- Log transformation
+- Correlation analysis
+- Model training and evaluation
+
+The model achieved **0.92 recall for fraudulent transactions** on a large test dataset.
 
 ### Waste Heat Recovery from Nuclear Reactors
-Evaluated the feasibility of recovering nuclear waste heat using **sustainability, stakeholder, and scenario-based analysis** across economic, social, and environmental dimensions.
+
+Evaluated whether waste heat from nuclear reactors could be recovered sustainably and at a meaningful scale.
+
+Conducted:
+
+- Stakeholder analysis
+- Materiality assessment
+- Sustainability evaluation
+- Scenario comparison
+- Technical, cost, and policy analysis
+
+The recommended scenario estimated a potential reduction of approximately **332,880 tonnes of CO₂ per year**.
 
 ## Technical Skills
 
-**Programming**  
-Python, C++ (Arduino)
+### Programming
 
-**Machine Learning & Deep Learning**  
-PyTorch, Scikit-learn, Transformers, Autoencoders, Artificial Neural Networks, Logistic Regression
+- Python
+- C++
+- Arduino C
+- SQL
 
-**Reinforcement Learning**  
-PPO, TD3, Stable-Baselines3, Gymnasium
+### Automation, Embedded Systems and Control
 
-**Simulation & Robotics**  
-MuJoCo, Isaac Gym, Embedded Control, Autonomous Systems
+- Sensor-actuator systems
+- Finite-state machines
+- Embedded control logic
+- Motor control
+- Power monitoring
+- Wireless communication
+- Real-time monitoring
+- Autonomous systems
 
-**Data & Experimentation**  
-Pandas, NumPy, Matplotlib, EDA, Weights & Biases
+### Robotics and Simulation
 
-**Tools**  
-Git, GitHub, Jupyter Notebook, Visual Studio Code
+- NVIDIA Isaac Sim
+- MuJoCo
+- Holosoma
+- MJLab
+- ROS
+- Humanoid locomotion simulation
+- Sensor fusion
+- Autonomous robotics
+
+### Machine Learning and AI
+
+- PyTorch
+- TensorFlow
+- Scikit-learn
+- Transformers
+- Autoencoders
+- Artificial Neural Networks
+- Logistic Regression
+- Classification
+- Anomaly detection
+- Predictive modelling
+- Model evaluation
+
+### Reinforcement Learning
+
+- PPO
+- TD3
+- FastTD3
+- FastSAC
+- Stable-Baselines3
+- Gymnasium
+
+### RAG and AI Applications
+
+- FAISS
+- Embeddings
+- SentenceTransformers
+- Prompt engineering fundamentals
+- PDF document processing
+- Document question-answering
+- Unstructured data analysis
+
+### Cloud and Development Tools
+
+- AWS
+- Docker
+- Git
+- GitHub
+- Linux
+- Jupyter Notebook
+- Visual Studio Code
+- Weights & Biases
+
+### Data and Experimentation
+
+- Pandas
+- NumPy
+- Matplotlib
+- Exploratory data analysis
+- Benchmarking
+- Experimental design
+- Training-speed analysis
+- Performance evaluation
+- Technical documentation
 
 ## Research Background
-Previously worked as a **Nanoscience Student Researcher**, where I modeled and analyzed magnetic switching behavior of Fe nanoparticles using **physics-based micromagnetic simulations in OOMMF** for storage and sensing applications.
+
+Previously worked as a **Nanoscience Student Researcher**, where I modelled and analysed the magnetic switching behaviour of iron nanoparticles.
+
+I used **OOMMF micromagnetic simulations** to study different nanodot sizes and geometries, including:
+
+- Hysteresis behaviour
+- Magnetization states
+- Vortex nucleation
+- Annihilation fields
+- Magnetic switchability
+
+The work explored the potential use of iron-based nanomaterials in **high-density data-storage and sensing applications**.
+
+## Education
+
+- **Master of Engineering in Systems and Technology — Systems and Automation**  
+  McMaster University
+
+- **Master of Technology in Nanoscience and Nanotechnology**  
+  Panjab University
+
+- **Bachelor of Technology in Computer Science and Computer Technology**  
+  Punjab Technical University
+
+## Areas of Interest
+
+I am interested in opportunities involving:
+
+- Automation engineering
+- Embedded software
+- Robotics and autonomous systems
+- Simulation engineering
+- Applied AI and machine learning
+- Intelligent control systems
+- IoT and sensor-based systems
+- Python software development
 
 ## Connect With Me
-- LinkedIn: [linkedin.com/in/manmeetkaureng](https://linkedin.com/in/manmeetkaureng)
+
+- [LinkedIn](https://linkedin.com/in/manmeetkaureng)
+- [GitHub](https://github.com/ManMeet1812)
